@@ -232,7 +232,7 @@ This project is licensed under the MIT License.
 
 **Course:** Data Analysis / Visualization Course
 **Project Type:** Academic Project
-**Date:** 2024-11
+**Date:** 2025-11
 
 ---
 
